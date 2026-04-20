@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": "l1",
+      "title": "Budget Office Laptop",
+      "description": "Lightweight 14 inch laptop with long battery life. Ideal for documents and browsing.",
+      "features": "8GB RAM, 256GB SSD, Windows 11",
+      "category": "laptop",
+      "price": 42000,
+      "tags": ["office", "budget"]
+    },
+    {
+      "id": "l2",
+      "title": "Gaming Laptop Pro",
+      "description": "RTX GPU and high refresh display for gaming under 80000.",
+      "features": "16GB RAM, RTX 4060, 165Hz display",
+      "category": "laptop",
+      "price": 79000,
+      "tags": ["gaming", "performance"]
+    }
+  ]
+}
